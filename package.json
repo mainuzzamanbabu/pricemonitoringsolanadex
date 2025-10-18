@@ -1,0 +1,28 @@
+{
+  "name": "solana-arb-bot-free",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p .",
+    "start": "node --enable-source-maps dist/src/test-realtime-monitor.js",
+    "dev": "tsx src/test-realtime-monitor.ts",
+    "discover:raydium": "tsx src/scripts/discoverRaydium.ts"
+  },
+  "dependencies": {
+    "@orca-so/whirlpools-sdk": "^0.16.0",
+    "@raydium-io/raydium-sdk": "^1.3.1-beta.58",
+    "@solana/spl-token": "^0.4.14",
+    "@solana/web3.js": "^1.95.0",
+    "decimal.js": "^10.4.3",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  },
+  "optionalDependencies": {
+    "@orca-so/whirlpools": "^0.15.0",
+    "@raydium-io/raydium-sdk-v2": "^0.1.65"
+  }
+}
